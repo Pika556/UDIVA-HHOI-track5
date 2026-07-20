@@ -1,0 +1,18 @@
+name: hhoi_vlm_bw
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - ffmpeg
+  - pip:
+      - -r ../requirements.txt
+
+# Also run capture_environment.sh on the original server and include the
+# generated captured/ files in the archive for exact verification.
+
